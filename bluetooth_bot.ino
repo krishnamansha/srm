@@ -2,7 +2,7 @@
 BluetoothSerial SerialBT;
 
 #define s 150    //base speed
-#define t 150    //turning speed
+
 #define IN1 18   // Motor1 direction pin
 #define IN2 19  // Motor1 direction pin
 #define IN3 21  // Motor2 direction pin
@@ -55,19 +55,19 @@ void loop() {
 void turnRight() {
   digitalWrite(IN1, LOW);
   digitalWrite(IN2, HIGH);
-  analogWrite(en1, t);  // Adjust speed here
+  analogWrite(en1, s);  // Adjust speed here
   digitalWrite(IN3, HIGH);
   digitalWrite(IN4, LOW);
-  analogWrite(en2, t);  // Adjust speed here
+  analogWrite(en2, s);  // Adjust speed here
 }
 
 void turnLeft() {
   digitalWrite(IN1, HIGH);
   digitalWrite(IN2, LOW);
-  analogWrite(en1, t);  // Adjust speed here
+  analogWrite(en1, s);  // Adjust speed here
   digitalWrite(IN3, LOW);
   digitalWrite(IN4, HIGH);
-  analogWrite(en2, t);  // Adjust speed here
+  analogWrite(en2, s);  // Adjust speed here
 }
 
 
